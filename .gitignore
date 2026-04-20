@@ -1,0 +1,26 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/auth/__pycache__/
+backend/app/documents/__pycache__/
+backend/app/query/__pycache__/
+backend/app/history/__pycache__/
+backend/app/rag/__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables — never commit these
+backend/.env
+
+# Uploaded files and vector store — too large for Git
+backend/uploads/
+backend/chroma_store/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
